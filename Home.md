@@ -1,5 +1,11 @@
 Welcome to the PeakSeeker wiki!
 
+5/30/15 Update:
+- Added an option to allow you to restrict to one width when fitting to the peak range.
+- This is represented by the ForceWidth option, which can be true or false, and the ForcedWidth.
+- Added the MultiEnvelopes option which allows peaks to belong to multiple envelopes.
+- Added the underlying peaks shown in the deconvoluted mass peak display
+
 3/19/15 Update:
 - Fixed error in setting “NeedCrossing” to 0
 - Added automatic output display saving option. See the "SAVING DISPLAYED OUTPUT" section of the OPTIONS.txt
